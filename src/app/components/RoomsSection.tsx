@@ -76,7 +76,7 @@ export default function RoomsSection() {
                     </span>
                   </div>
                   <div className="md:col-span-2">
-                    <p className="font-display text-5xl font-light text-accent">0{i + 1}</p>
+                    <p className="font-numeral text-5xl font-light text-accent">0{i + 1}</p>
                     <h3 className="mt-3 font-display text-3xl font-medium text-primary-foreground md:text-4xl">
                       {room?.name}
                     </h3>
@@ -102,7 +102,7 @@ export default function RoomsSection() {
                     <p className="text-[12px] font-semibold uppercase tracking-[0.3em] text-accent">
                       {t?.rooms?.statLabel}
                     </p>
-                    <p className="mt-4 font-display text-numeral font-light text-primary-foreground">
+                    <p className="mt-4 font-numeral text-numeral font-light text-primary-foreground">
                       {t?.rooms?.statValue}
                     </p>
                   </div>

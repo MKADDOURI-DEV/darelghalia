@@ -1,6 +1,6 @@
 import React from 'react';
 import type { Metadata, Viewport } from 'next';
-import { Manrope, Cormorant_Garamond, Noto_Naskh_Arabic } from 'next/font/google';
+import { Manrope, Cormorant_Garamond, Playfair_Display, Noto_Naskh_Arabic } from 'next/font/google';
 import '../styles/tailwind.css';
 import { LanguageProvider } from '@/context/LanguageContext';
 import MusicPlayer from '@/components/MusicPlayer';
@@ -18,6 +18,13 @@ const cormorant = Cormorant_Garamond({
   weight: ['300', '400', '500', '600', '700'],
   style: ['normal', 'italic'],
   variable: '--font-cormorant',
+  display: 'swap',
+});
+
+const playfairNumeral = Playfair_Display({
+  subsets: ['latin'],
+  weight: ['400', '500'],
+  variable: '--font-numeral',
   display: 'swap',
 });
 
@@ -58,7 +65,7 @@ export default function RootLayout({
   return (
     <html
       lang="fr"
-      className={`${manrope.variable} ${cormorant.variable} ${naskh.variable}`}
+      className={`${manrope.variable} ${cormorant.variable} ${playfairNumeral.variable} ${naskh.variable}`}
     >
       <body className={manrope.className}>
         <LanguageProvider>{children}</LanguageProvider>

@@ -28,7 +28,7 @@ export default function HeritageSection() {
                 <p className="text-[11px] font-semibold uppercase tracking-[0.3em] text-accent">
                   {t?.heritage?.factLabel}
                 </p>
-                <p className="mt-2 font-display text-5xl font-light text-primary-foreground">
+                <p className="mt-2 font-numeral text-5xl font-light text-primary-foreground">
                   {t?.heritage?.factValue}
                 </p>
               </div>
@@ -69,7 +69,7 @@ export default function HeritageSection() {
                 “{t?.heritage?.quote}”
               </blockquote>
               <div>
-                <p className="text-numeral font-display font-light text-accent">{t?.heritage?.factValue}</p>
+                <p className="text-numeral font-numeral font-light text-accent">{t?.heritage?.factValue}</p>
                 <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{t?.heritage?.factNote}</p>
               </div>
             </div>
